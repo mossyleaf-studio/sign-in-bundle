@@ -1,0 +1,21 @@
+deptrac:
+  paths:
+    - ./src
+  cache_file: ./var/.deptrac.cache
+  layers:
+    - name: Application
+      collectors:
+        - type: directory
+          value: src/Application/.*
+    - name: Infrastructure
+      collectors:
+        - type: directory
+          value: src/Infrastructure/.*
+    - name: Presentation
+      collectors:
+        - type: directory
+          value: src/Presentation/.*
+  ruleset:
+    Application: ~
+    Infrastructure: [Application]
+    Presentation: [Application]

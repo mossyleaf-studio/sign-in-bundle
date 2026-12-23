@@ -1,0 +1,43 @@
+{
+    "name": "mossyleaf-studio/sign-in-bundle",
+    "description": "Sign-in with the mossyleaf accounts for the mossyleaf Symfony apps",
+    "type": "symfony-bundle",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.5",
+        "symfony/dependency-injection": "^8.1",
+        "symfony/event-dispatcher": "^8.1",
+        "symfony/framework-bundle": "^8.1",
+        "symfony/http-client": "^8.1",
+        "symfony/http-client-contracts": "^3.6",
+        "symfony/http-foundation": "^8.1",
+        "symfony/http-kernel": "^8.1",
+        "symfony/routing": "^8.1",
+        "symfony/security-bundle": "^8.1",
+        "symfony/security-core": "^8.1",
+        "symfony/security-http": "^8.1",
+        "symfony/translation": "^8.1",
+        "symfony/translation-contracts": "^3.6"
+    },
+    "require-dev": {
+        "deptrac/deptrac": "^4.7",
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "phpstan/phpstan": "^2.3",
+        "phpstan/phpstan-phpunit": "^2.1",
+        "phpunit/phpunit": "^13.4",
+        "symfony/browser-kit": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mossyleaf\\SignIn\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Mossyleaf\\SignIn\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
